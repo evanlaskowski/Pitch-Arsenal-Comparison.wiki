@@ -1,1 +1,1 @@
-### ### ### Welcome to the Pitch-Arsenal-Comparison wiki!
+Welcome to the Pitch-Arsenal-Comparison wiki!
